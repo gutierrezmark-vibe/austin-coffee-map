@@ -1,0 +1,1 @@
+{ "name": "Austin Brew Atlas", "short_name": "Brew Atlas", "start_url": "./", "display": "standalone", "background_color": "#1c1330", "theme_color": "#1c1330", "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }] }
