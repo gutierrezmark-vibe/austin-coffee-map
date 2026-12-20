@@ -401,3 +401,8 @@
     *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
   }
 }
+
+/* Unlayered so it beats maplibre-gl.css (layered rules always lose to unlayered ones) */
+.hover-pop .maplibregl-popup-content { background: oklch(0.2 0.03 300 / 0.94); color: #fff; border: 1px solid oklch(1 0 0 / 0.14); }
+.hover-pop .hp b { color: #fff; font-weight: 700; }
+.hover-pop .hp small { color: oklch(0.86 0.03 300); }
