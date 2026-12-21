@@ -1,0 +1,29 @@
+name: Discover new coffee shops
+
+# Re-scans OpenStreetMap for Austin coffee shops, cafés, carts and trucks every
+# morning. Newly listed places get a first-seen date, which the app shows as NEW.
+on:
+  schedule:
+    - cron: '17 11 * * *' # ~5–6 AM in Austin
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/fetch-osm.mjs
+      - name: Commit if anything changed
+        run: |
+          git config user.name "coffee-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Daily coffee shop sync: $(date -u +%F)"
+          git push
