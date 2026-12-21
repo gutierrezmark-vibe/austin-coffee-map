@@ -87,6 +87,7 @@ export interface Settings {
   theme: 'dark' | 'light'
   mapStyle: 'liberty' | 'bright' | 'positron' | 'dark'
   units: 'mi' | 'km'
+  vault?: string // shared-notes id derived from the passphrase (the phrase itself is never stored)
 }
 
 export type View = 'map' | 'split' | 'list'

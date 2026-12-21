@@ -1,0 +1,18 @@
+rules_version = '2';
+// Shared notes live at /vaults/{id}, where id is a 64-character value derived
+// from your passphrase on your own device. Nobody can list documents, so a
+// vault can only be opened by someone who knows the passphrase.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /vaults/{vault} {
+      allow get: if vault.matches('^[0-9a-f]{64}$');
+      allow create, update: if vault.matches('^[0-9a-f]{64}$')
+        && request.resource.data.keys().hasOnly(['entries', 'updated'])
+        && request.resource.data.entries is map;
+      allow list, delete: if false;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

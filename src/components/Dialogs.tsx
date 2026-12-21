@@ -8,6 +8,7 @@ import { googleTrafficMatrix, tomtomTrafficMany } from '../lib/routing'
 import { useRows } from '../useShopList'
 import type { Category, Shop } from '../types'
 import { CATEGORY_META } from '../lib/data'
+import { deriveVaultId, syncConfigured } from '../lib/sync'
 
 export function Modal({ open, onClose, title, children, wide }: { open: boolean; onClose: () => void; title: string; children: ReactNode; wide?: boolean }) {
   const ref = useRef<HTMLDialogElement>(null)
@@ -45,6 +46,41 @@ export function HomeForm({ onDone }: { onDone?: () => void }) {
       <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Your home address, e.g. 123 Main St, Austin TX" autoComplete="street-address" />
       <button className="btn primary" disabled={busy || !q.trim()}>{busy ? 'Finding…' : 'Set home'}</button>
     </form>
+  )
+}
+
+function SharedNotes() {
+  const { settings, setSettings, syncState, syncError, toast } = useApp()
+  const [phrase, setPhrase] = useState('')
+  const [busy, setBusy] = useState(false)
+  if (!syncConfigured()) return null
+  async function connect() {
+    if (phrase.trim().length < 8) { toast('Use at least 8 characters, e.g. ingrid-mark-latte-2026', 'err'); return }
+    setBusy(true)
+    const vault = await deriveVaultId(phrase)
+    setBusy(false)
+    setPhrase('')
+    setSettings({ vault })
+    toast('Sharing on: your notes now sync', 'ok')
+  }
+  const label = { off: 'Off', connecting: 'Connecting…', live: '● Live: changes sync both ways', error: '⚠︎ Problem syncing' }[syncState]
+  return (
+    <section className="set">
+      <h3>👫 Shared notes</h3>
+      <p className="fine">Enter the same passphrase on each of your devices (yours and Ingrid's). Stars, reviews, notes, tags, favorites and visited marks are then shared and update within seconds. The phrase itself is never stored or sent: it's turned into a private address for your notes.</p>
+      {settings.vault ? (
+        <>
+          <p className={`sync-status ${syncState}`}>{label}</p>
+          {syncError && <p className="fine">{syncError}</p>}
+          <button className="btn" onClick={() => { setSettings({ vault: undefined }); toast('Sharing turned off on this device. Your notes stay here.') }}>Turn off sharing on this device</button>
+        </>
+      ) : (
+        <form className="row-form" onSubmit={(e) => { e.preventDefault(); connect() }}>
+          <input type="password" autoComplete="off" value={phrase} onChange={(e) => setPhrase(e.target.value)} placeholder="Shared passphrase, e.g. ingrid-mark-latte-2026" aria-label="Shared passphrase" />
+          <button className="btn primary" disabled={busy}>{busy ? 'Connecting…' : 'Start sharing'}</button>
+        </form>
+      )}
+    </section>
   )
 }
 
@@ -131,9 +167,11 @@ export function Settings({ open, onClose }: { open: boolean; onClose: () => void
         </label>
       </section>
 
+      <SharedNotes />
+
       <section className="set">
         <h3>💾 Your data</h3>
-        <p className="fine">Reviews, stars, favorites, notes and tags are saved automatically in this browser. Export a backup to move them to another device.</p>
+        <p className="fine">Reviews, stars, favorites, notes and tags are saved automatically in this browser, and shared when Shared notes is on. Export a backup any time.</p>
         <div className="row-form">
           <button className="btn" onClick={doExport}>Export backup</button>
           <button className="btn" onClick={() => fileRef.current?.click()}>Import backup</button>

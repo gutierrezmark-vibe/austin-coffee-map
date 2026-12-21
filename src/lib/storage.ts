@@ -62,7 +62,7 @@ export async function exportAll() {
   return {
     app: 'austin-coffee-map',
     exportedAt: new Date().toISOString(),
-    settings: { ...(await loadSettings()), googleKey: undefined, tomtomKey: undefined },
+    settings: { ...(await loadSettings()), googleKey: undefined, tomtomKey: undefined, vault: undefined },
     entries: await loadUserEntries(),
     myShops: await loadMyShops(),
     discovered: await loadDiscovered(),
@@ -73,7 +73,7 @@ export async function importAll(data: unknown) {
   const d = data as Awaited<ReturnType<typeof exportAll>>
   if (!d || d.app !== 'austin-coffee-map') throw new Error('Not an Austin Coffee Map backup file')
   const cur = await loadSettings()
-  await saveSettings({ ...cur, ...d.settings, googleKey: cur.googleKey, tomtomKey: cur.tomtomKey })
+  await saveSettings({ ...cur, ...d.settings, googleKey: cur.googleKey, tomtomKey: cur.tomtomKey, vault: cur.vault })
   await saveUserEntries({ ...(await loadUserEntries()), ...d.entries })
   await saveMyShops(d.myShops ?? [])
   await saveDiscovered(d.discovered ?? [])

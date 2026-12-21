@@ -5,6 +5,7 @@ import * as db from './lib/storage'
 import { loadBaseData, mergeShops, sameShop } from './lib/data'
 import { fetchLive } from './lib/google'
 import { osrmTable } from './lib/routing'
+import { mergeEntries, pushEntry, pushMany, subscribeVault } from './lib/sync'
 
 export interface Filters {
   categories: Set<Category>
@@ -73,12 +74,43 @@ function useAppStateImpl() {
     setSettingsState((cur) => { const next = { ...cur, ...patch }; db.saveSettings(next); return next })
   }, [])
 
+  // ---- Shared notes (passphrase sync) ----
+  const entriesRef = useRef(entries)
+  entriesRef.current = entries
+  const vaultRef = useRef(settings.vault)
+  vaultRef.current = settings.vault
+  const [syncState, setSyncState] = useState<'off' | 'connecting' | 'live' | 'error'>('off')
+  const [syncError, setSyncError] = useState<string | null>(null)
+
+  useEffect(() => {
+    const vault = settings.vault
+    if (!ready || !vault) { setSyncState('off'); return }
+    setSyncState('connecting')
+    let unsub: (() => void) | undefined
+    let cancelled = false
+    subscribeVault(
+      vault,
+      (remote) => {
+        const { merged, toUpload } = mergeEntries(entriesRef.current, remote)
+        entriesRef.current = merged
+        setEntries(merged)
+        db.saveUserEntries(merged)
+        if (Object.keys(toUpload).length) pushMany(vault, toUpload).catch((e) => setSyncError((e as Error).message))
+        setSyncState('live'); setSyncError(null)
+      },
+      (msg) => { setSyncState('error'); setSyncError(msg) },
+    ).then((u) => { if (cancelled) u(); else unsub = u }).catch((e) => { setSyncState('error'); setSyncError((e as Error).message) })
+    return () => { cancelled = true; unsub?.() }
+  }, [ready, settings.vault])
+
   const updateEntry = useCallback((id: string, patch: Partial<UserEntry>) => {
-    setEntries((cur) => {
-      const next = { ...cur, [id]: { ...cur[id], ...patch, updatedAt: Date.now() } }
-      db.saveUserEntries(next)
-      return next
-    })
+    const entry = { ...entriesRef.current[id], ...patch, updatedAt: Date.now() }
+    const next = { ...entriesRef.current, [id]: entry }
+    entriesRef.current = next
+    setEntries(next)
+    db.saveUserEntries(next)
+    const vault = vaultRef.current
+    if (vault) pushEntry(vault, id, entry).catch((e) => { setSyncState('error'); setSyncError((e as Error).message) })
   }, [])
 
   // Drive times for every shop from home (OSRM), filling in any missing ones.
@@ -162,7 +194,7 @@ function useAppStateImpl() {
   const select = useCallback((id: string | null) => setSelectedId(id), [])
 
   return {
-    ready, settings, setSettings, entries, updateEntry, shops, byId, base, live, loadLive, drive, mergeDrive, driveProgress,
+    ready, settings, setSettings, entries, updateEntry, syncState, syncError, shops, byId, base, live, loadLive, drive, mergeDrive, driveProgress,
     selectedId, select, hoverId, setHoverId, view, setView, query, setQuery, sort, setSort, filters, setFilters,
     toasts, toast, now, addDiscovered, addOsmLive, discovered, myShops, addMyShop, removeMyShop,
     reloadUser: async () => { setEntries(await db.loadUserEntries()); setMyShops(await db.loadMyShops()); setDiscovered(await db.loadDiscovered()); setSettingsState(await db.loadSettings()) },
