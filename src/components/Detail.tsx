@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useApp } from '../store'
 import { useRows } from '../useShopList'
-import { CategoryChip, ShopArt, Stars, StatusChip } from './bits'
-import { CATEGORY_META, menuLinks, reviewLinks } from '../lib/data'
+import { CategoryChip, ShopArt, ShopImage, Stars, StatusChip } from './bits'
+import { CATEGORY_META, menuLinks, reviewLinks, sitePreview, siteUrl } from '../lib/data'
 import { bearingLabel, formatDistance, formatDuration } from '../lib/geo'
 import { bestRoute } from '../lib/routing'
 
-type Tab = 'overview' | 'reviews' | 'menu' | 'mine'
+type Tab = 'overview' | 'reviews' | 'menu' | 'site' | 'mine'
 
 export function Detail() {
   const app = useApp()
@@ -28,7 +28,9 @@ export function Detail() {
 
   if (!row) return null
   const { shop, entry, live, status, drive } = row
-  const photos = live?.photos ?? []
+  const preview = sitePreview(shop)
+  const photos = live?.photos.length ? live.photos : preview?.image ? [{ url: preview.image, attribution: 'the shop\'s website' }] : []
+  const website = live?.website ?? shop.website ?? undefined
   const h = settings.home
   const meta = CATEGORY_META[shop.category]
   const dirUrl = h
@@ -51,7 +53,7 @@ export function Detail() {
       <div className="detail-hero">
         {photos.length ? (
           <>
-            <img key={photos[photoIdx]?.url} src={photos[photoIdx]?.url} alt={`${shop.name} photo`} />
+            <ShopImage key={photos[photoIdx]?.url} src={photos[photoIdx]?.url} shop={shop} className="hero-art" alt={`${shop.name} photo`} />
             {photos.length > 1 && (
               <div className="hero-nav">
                 <button onClick={() => setPhotoIdx((photoIdx - 1 + photos.length) % photos.length)} aria-label="Previous photo">‹</button>
@@ -59,7 +61,7 @@ export function Detail() {
                 <button onClick={() => setPhotoIdx((photoIdx + 1) % photos.length)} aria-label="Next photo">›</button>
               </div>
             )}
-            {photos[photoIdx]?.attribution && <small className="hero-credit">📷 {photos[photoIdx].attribution} via Google</small>}
+            {photos[photoIdx]?.attribution && <small className="hero-credit">📷 {photos[photoIdx].attribution}{live?.photos.length ? ' via Google' : ''}</small>}
           </>
         ) : (
           <ShopArt shop={shop} className="hero-art" />
@@ -138,9 +140,9 @@ export function Detail() {
       </div>
 
       <nav className="tabs" role="tablist">
-        {(['overview', 'reviews', 'menu', 'mine'] as Tab[]).map((t) => (
+        {(['overview', 'reviews', 'menu', ...(website ? ['site'] : []), 'mine'] as Tab[]).map((t) => (
           <button key={t} role="tab" aria-selected={tab === t} className={tab === t ? 'on' : ''} onClick={() => setTab(t)}>
-            {{ overview: 'Overview', reviews: `Reviews${live?.reviews.length ? ` (${live.reviews.length})` : ''}`, menu: 'Menu', mine: 'My notes' }[t]}
+            {{ overview: 'Overview', reviews: `Reviews${live?.reviews.length ? ` (${live.reviews.length})` : ''}`, menu: 'Menu', site: 'Website', mine: 'My notes' }[t]}
           </button>
         ))}
       </nav>
@@ -245,6 +247,31 @@ export function Detail() {
               </div>
             </section>
           </>
+        )}
+
+        {tab === 'site' && website && (
+          <section className="site-tab">
+            <div className="site-bar">
+              <span className="site-host">{new URL(siteUrl(website)).hostname.replace(/^www\./, '')}</span>
+              <a className="btn primary" href={siteUrl(website)} target="_blank" rel="noreferrer">Open full site ↗</a>
+            </div>
+            {preview?.frame ? (
+              <iframe
+                key={website}
+                className="site-frame"
+                src={siteUrl(website)}
+                title={`${shop.name} website`}
+                loading="lazy"
+                referrerPolicy="no-referrer"
+                sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms"
+              />
+            ) : (
+              <div className="site-blocked">
+                {preview?.image && <img src={preview.image} alt="" referrerPolicy="no-referrer" />}
+                <p>{preview ? 'This shop\'s website doesn\'t allow being shown inside another site.' : 'This website hasn\'t been checked yet.'} Use <b>Open full site</b> to see it in a new tab.</p>
+              </div>
+            )}
+          </section>
         )}
 
         {tab === 'mine' && (

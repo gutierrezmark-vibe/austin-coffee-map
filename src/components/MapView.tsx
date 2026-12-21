@@ -81,8 +81,12 @@ export function MapView({ rows }: { rows: Row[] }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
-  // Style switch
+  // Style switch (the map was created with the current style, so skip the first run:
+  // reloading it right away raced with our layer setup and left the page blank)
+  const shownStyle = useRef(settings.mapStyle)
   useEffect(() => {
+    if (shownStyle.current === settings.mapStyle) return
+    shownStyle.current = settings.mapStyle
     mapRef.current?.setStyle(STYLES[settings.mapStyle] ?? STYLES.liberty)
   }, [settings.mapStyle])
 
@@ -91,6 +95,7 @@ export function MapView({ rows }: { rows: Row[] }) {
     const map = mapRef.current
     if (!map || !styleTick) return
     const font = ['Noto Sans Bold']
+    if (!map.style?._loaded) { map.once('style.load', () => setStyleTick((t) => t + 1)); return }
     if (!map.getSource('shops')) {
       map.addSource('shops', { type: 'geojson', data: toGeoJSON(rowsRef.current) })
       map.addSource('rings', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } })

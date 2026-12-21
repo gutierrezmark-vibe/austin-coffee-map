@@ -1,7 +1,7 @@
 import { memo } from 'react'
 import { useApp } from '../store'
 import type { Row } from '../useShopList'
-import { CategoryChip, DriveLine, ShopArt, Stars, StatusChip } from './bits'
+import { CategoryChip, DriveLine, ShopImage, Stars, StatusChip } from './bits'
 
 export function ListView({ rows, grid }: { rows: Row[]; grid?: boolean }) {
   const { selectedId } = useApp()
@@ -23,7 +23,6 @@ export function ListView({ rows, grid }: { rows: Row[]; grid?: boolean }) {
 const Card = memo(function Card({ row, selected, index }: { row: Row; selected: boolean; index: number }) {
   const { select, updateEntry, settings, setHoverId } = useApp()
   const { shop, entry, live, status } = row
-  const photo = live?.photos[0]?.url
   return (
     <article
       className={`card ${selected ? 'selected' : ''}`}
@@ -35,7 +34,7 @@ const Card = memo(function Card({ row, selected, index }: { row: Row; selected: 
       onKeyDown={(e) => e.key === 'Enter' && select(shop.id)}
     >
       <div className="card-media">
-        {photo ? <img src={photo} alt="" loading="lazy" /> : <ShopArt shop={shop} />}
+        <ShopImage src={row.photo} shop={shop} />
         {row.isNew && <span className="badge-new">NEW</span>}
         {shop.bucketList && <span className="badge-bucket" title="On your bucket list">🪣</span>}
       </div>

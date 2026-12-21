@@ -3,7 +3,7 @@ import { useMemo } from 'react'
 import { useApp } from './store'
 import { haversineMeters } from './lib/geo'
 import { hoursStatus, type HoursStatus } from './lib/hours'
-import { CATEGORY_META, isNew } from './lib/data'
+import { CATEGORY_META, isNew, sitePreview } from './lib/data'
 import type { DriveInfo, LivePlace, Shop, UserEntry } from './types'
 
 export interface Row {
@@ -15,6 +15,7 @@ export interface Row {
   status: HoursStatus
   rating?: number
   isNew: boolean
+  photo?: string // Google photo if a paid key gives one, else the shop website's share picture
 }
 
 export function useRows() {
@@ -34,6 +35,7 @@ export function useRows() {
         status: hoursStatus(shop, lv, now),
         rating: lv?.rating ?? shop.listRating ?? undefined,
         isNew: isNew(shop),
+        photo: lv?.photos[0]?.url ?? sitePreview(shop)?.image,
       }
     })
   }, [shops, entries, live, drive, settings.home, now])

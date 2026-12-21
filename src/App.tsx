@@ -106,27 +106,65 @@ function FilterBar({ count }: { count: number }) {
   const { filters, setFilters, sort, setSort, settings } = useApp()
   const all = useRows()
   const counts = Object.fromEntries(ALL_CATEGORIES.map((c) => [c, all.filter((r) => r.shop.category === c).length]))
-  const toggleCat = (c: (typeof ALL_CATEGORIES)[number], solo: boolean) => {
-    setFilters((f) => {
-      let next = new Set(f.categories)
-      if (solo) next = next.size === 1 && next.has(c) ? new Set(ALL_CATEGORIES) : new Set([c])
-      else if (next.has(c)) next.delete(c)
-      else next.add(c)
-      if (!next.size) next = new Set(ALL_CATEGORIES)
-      return { ...f, categories: next }
-    })
+  type Cat = (typeof ALL_CATEGORIES)[number]
+  // Tap hides/shows a category. Double-tap or long-press shows only that one
+  // (again to bring everything back).
+  const toggleCat = (c: Cat) => setFilters((f) => {
+    const next = new Set(f.categories)
+    if (next.has(c)) next.delete(c)
+    else next.add(c)
+    return { ...f, categories: next.size ? next : new Set(ALL_CATEGORIES) }
+  })
+  const soloCat = (c: Cat) => setFilters((f) => {
+    const alreadySolo = f.categories.size === 1 && f.categories.has(c)
+    return { ...f, categories: alreadySolo ? new Set(ALL_CATEGORIES) : new Set([c]) }
+  })
+  const lastTap = useRef<{ c: Cat; t: number; before: Set<Cat> } | null>(null)
+  const pressTimer = useRef<number | undefined>(undefined)
+  const longPressed = useRef(false)
+  const onCatClick = (c: Cat) => {
+    if (longPressed.current) { longPressed.current = false; return }
+    const now = Date.now()
+    const prev = lastTap.current
+    if (prev && prev.c === c && now - prev.t < 350) {
+      lastTap.current = null
+      // Undo the first tap's toggle, then solo from the original state
+      setFilters((f) => ({ ...f, categories: new Set(prev.before) }))
+      soloCat(c)
+      return
+    }
+    lastTap.current = { c, t: now, before: new Set(filters.categories) }
+    toggleCat(c)
   }
+  const startPress = (c: Cat) => {
+    window.clearTimeout(pressTimer.current)
+    pressTimer.current = window.setTimeout(() => { longPressed.current = true; soloCat(c); navigator.vibrate?.(15) }, 550)
+  }
+  const endPress = () => window.clearTimeout(pressTimer.current)
+  const allOn = filters.categories.size === ALL_CATEGORIES.length
   const flag = (k: 'openNow' | 'favorites' | 'bucketOnly' | 'notVisited' | 'visited' | 'together' | 'newOnly', label: string) => (
     <button className={`flag ${filters[k] ? 'on' : ''}`} onClick={() => setFilters((f) => ({ ...f, [k]: !f[k], ...(k === 'visited' ? { notVisited: false } : k === 'notVisited' ? { visited: false } : {}) }))}>{label}</button>
   )
   return (
     <div className="filterbar">
       <div className="scroller">
+        <button className={`cat all ${allOn ? 'on' : ''}`} style={{ ['--c' as string]: '#a3a3a3' }} onClick={() => setFilters((f) => ({ ...f, categories: new Set(ALL_CATEGORIES) }))} disabled={allOn} title="Show every category">↺ All</button>
         {ALL_CATEGORIES.filter((c) => counts[c]).map((c) => {
           const m = CATEGORY_META[c]
           const on = filters.categories.has(c)
           return (
-            <button key={c} className={`cat ${on ? 'on' : ''}`} style={{ ['--c' as string]: m.color }} onClick={(e) => toggleCat(c, !e.shiftKey)} title="Click to show only this · Shift-click to add/remove">
+            <button
+              key={c}
+              className={`cat ${on ? 'on' : ''}`}
+              style={{ ['--c' as string]: m.color }}
+              aria-pressed={on}
+              onClick={() => onCatClick(c)}
+              onPointerDown={() => startPress(c)}
+              onPointerUp={endPress}
+              onPointerLeave={endPress}
+              onContextMenu={(e) => e.preventDefault()}
+              title={`Tap to ${on ? 'hide' : 'show'} · double-tap or hold to show only ${m.label}`}
+            >
               <span className="dot" />{m.emoji} {m.label}<small>{counts[c]}</small>
             </button>
           )

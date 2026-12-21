@@ -19,6 +19,8 @@ jobs:
         with:
           node-version: 24
       - run: node scripts/fetch-osm.mjs
+      - name: Refresh shop website photos (new sites + any older than 30 days)
+        run: node scripts/fetch-site-previews.mjs || echo 'Website photo refresh failed; keeping existing data'
       - name: Commit if anything changed
         run: |
           git config user.name "coffee-bot"

@@ -36,12 +36,20 @@ export function sameShop(a: Pick<Shop, 'name' | 'lat' | 'lon'>, b: Pick<Shop, 'n
 
 type OsmFile = { updated: string; shops: Shop[] }
 
+export interface SitePreview { image?: string; frame: boolean; checked: string }
+/** Share picture + frame permission for each shop website, gathered daily by scripts/fetch-site-previews.mjs */
+let SITE_PREVIEWS: Record<string, SitePreview> = {}
+export const siteKey = (u: string) => u.trim().replace(/^http:\/\//i, 'https://').replace(/\/+$/, '').toLowerCase()
+export const sitePreview = (shop: Shop): SitePreview | undefined => (shop.website ? SITE_PREVIEWS[siteKey(shop.website)] : undefined)
+export const siteUrl = (u: string) => (/^https?:\/\//i.test(u) ? u : `https://${u}`)
+
 export async function loadBaseData() {
   const base = import.meta.env.BASE_URL
   const [bucket, osm, log] = await Promise.all([
     fetch(`${base}data/bucket-list.json`).then((r) => r.json()) as Promise<Shop[]>,
     fetch(`${base}data/osm-shops.json`).then((r) => r.json()) as Promise<OsmFile>,
     fetch(`${base}data/discovery-log.json`).then((r) => r.json()).catch(() => ({})) as Promise<Record<string, string>>,
+    fetch(`${base}data/site-previews.json`).then((r) => r.json()).then((p) => { SITE_PREVIEWS = p }).catch(() => {}),
   ])
   for (const s of osm.shops) s.firstSeen = log[s.id]
   return { bucket, osm: osm.shops, osmUpdated: osm.updated }

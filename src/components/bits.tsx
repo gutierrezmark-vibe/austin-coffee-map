@@ -47,6 +47,13 @@ export function CategoryChip({ c }: { c: Shop['category'] }) {
 function hash(s: string) { let h = 0; for (const ch of s) h = (h * 31 + ch.charCodeAt(0)) | 0; return Math.abs(h) }
 
 /** Colorful generated cover used until a live photo is available. */
+/** A photo that falls back to the generated cover art if it fails to load. */
+export function ShopImage({ src, shop, className = '', alt = '' }: { src?: string; shop: Shop; className?: string; alt?: string }) {
+  const [failed, setFailed] = useState<string | null>(null)
+  if (!src || failed === src) return <ShopArt shop={shop} className={className} />
+  return <img className={className} src={src} alt={alt} loading="lazy" referrerPolicy="no-referrer" onError={() => setFailed(src)} />
+}
+
 export function ShopArt({ shop, className = '' }: { shop: Shop; className?: string }) {
   const h = hash(shop.name)
   const a = h % 360

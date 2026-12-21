@@ -1,0 +1,1352 @@
+{
+ "https://604coffee.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://aholecoffee.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://auraislandhookah.com": {
+  "image": "https://auraislandhookah.com/og-image.jpg",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://austingrind.com": {
+  "image": "https://img1.wsimg.com/isteam/ip/07ea02ce-ae95-438e-b0b4-fc84daaca0ad/AustinGrindLogo-01.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://bakerylorraine.com": {
+  "image": "https://bakerylorraine.com/cdn/shop/files/BL_logo_white_500px_f5e05840-d246-4eb4-99ce-a6c5afc0ee58.webp?v=1770159499",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://barrettscoffee.com": {
+  "image": "https://www.barrettscoffee.com/cdn/shop/files/download-1.png?v=1612462606",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://bennucoffee.com": {
+  "image": "https://irp.cdn-website.com/4a41cac3/dms3rep/multi/opt/fav-1920w.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://betterhalfatx.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://blackfoxcoffee.com": {
+  "image": "https://cdn.shopify.com/s/files/1/0466/2162/2429/files/BLACKFOX-LOGO-BLACK_2x_b9c4d0d6-ce77-4598-a3f7-185913b11f67.png?height=628&pad_color=e8e8e1&v=1613711698&width=1200",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://blacksheepcoffee.us/blogs/locations/austin-6th-guadalupe": {
+  "image": "https://blacksheepcoffee.us/cdn/shop/articles/IMG_L0_001-1768216564-747793-424238335_7e59d3b9-2e47-4a44-887c-4da0f47ca65c.jpg?v=1775147600",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://bookpeople.com": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://buzzmillcoffee.com": {
+  "image": "https://static1.squarespace.com/static/59909bee17bffcfc0aadd77b/t/5b3ee8051ae6cf3aabd897fe/1530849287854/Proto12.jpg?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://cafecremeatx.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://cafecremeaustin.com": {
+  "image": "https://cafecremeaustin.com/images/front-walkway-dark.webp",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://cafecremeaustin.com/locations/downtown": {
+  "image": "https://cafecremeaustin.com/images/og/locations-downtown.jpg",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://cafenoseatx.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://carpenterhotel.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://cenoteaustin.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://centro-ut.com": {
+  "image": "https://centro-ut.com/cdn/shop/files/centro_logo_rectangular.png?v=1773011559",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://cherrywoodcoffeehouse.com": {
+  "image": "https://cherrywoodcoffeehouse.com/wp-content/uploads/2026/03/Cherrywood-Coffeehouse.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://codependentatx.com": {
+  "image": "https://codependentatx.com/wp-content/uploads/2023/06/Codependent-linear-C-websize.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://communitygardenaustin.com": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://cornerbakerycafe.com/location/round-rock": {
+  "error": "HTTP 404",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://cosmicpickle.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://cosmicsaltillo.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://cupprimo.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://cuveecoffee.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://desnudocoffee.com": {
+  "image": "https://desnudocoffee.com/cdn/shop/files/Instagram_post_-_5.jpg?v=1704483173",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://dogdaynitro.com": {
+  "image": "https://static1.squarespace.com/static/616f3befd7aaeb2d70062fd8/t/617f1d1d804b8772f5cc2b0c/1635720477229/nitroandcke.jpg?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://doxacoffeeroasters.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://driskillhotel.com/dining/1886-café-bakery": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://dutchbros.com": {
+  "image": "https://files.dutchbros.com/logos/primary_logo_windmill_blue_meta.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://easytiger.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://eggmanatx.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://epochcoffee.com": {
+  "image": "https://epochcoffee.com/wp-content/uploads/2022/11/Epoch_Logo_2022_simplified-01-scaled.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://espressochampagnechainlube.com": {
+  "image": "https://cdn.builder.io/api/v1/image/assets%2F969901bf92104f15b0b845609c541594%2F3b4a6d6cd4114d2ca37d1b51b764869a?width=1200",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://fig8coffee.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://figure8coffeepurveyors.com": {
+  "image": "https://www.figure8coffeepurveyors.com/cdn/shop/files/F8_LOGO_NEW.png?height=628&pad_color=ffffff&v=1795722693&width=1200",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://firstlightbookshop.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://flattrackcoffe.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://flattrackcoffee.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://fleetcoffee.com/pages/congress-ave-downtown": {
+  "image": "https://fleetcoffee.com/cdn/shop/files/fleet-coffee-social-card.png?v=1780238354",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://fleetcoffee.com/pages/manor-road-the-long-goodbye": {
+  "image": "https://fleetcoffee.com/cdn/shop/files/fleet-coffee-social-card.png?v=1780238354",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://fleetcoffee.com/pages/rainey-street": {
+  "image": "https://fleetcoffee.com/cdn/shop/files/fleet-coffee-social-card.png?v=1780238354",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://fleetcoffee.com/pages/webberville-the-original": {
+  "image": "https://fleetcoffee.com/cdn/shop/files/fleet-coffee-social-card.png?v=1780238354",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://flightpathcoffeehouse.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://genuinejoecoffeehouse.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://harazcoffeehouse.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://houndstoothcoffee.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://houndstoothcoffee.com/cafes/rock-rose": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://housing.utexas.edu/dining/dining-locations/coffee-shops/jester-java": {
+  "image": "https://housing.utexas.edu/sites/default/files/opengraph_images/ut_tower.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://housing.utexas.edu/dining/dining-locations/coffee-shops/longhorn-coffee-co": {
+  "image": "https://housing.utexas.edu/sites/default/files/opengraph_images/ut_tower.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://housing.utexas.edu/dining/dining-locations/coffee-shops/prufrocks": {
+  "image": "https://housing.utexas.edu/sites/default/files/opengraph_images/ut_tower.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://housing.utexas.edu/dining/dining-locations/coffee-shops/union-coffee-house": {
+  "image": "https://housing.utexas.edu/sites/default/files/opengraph_images/ut_tower.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://housing.utexas.edu/dining/dining-locations/coffee-shops/up-and-atom": {
+  "image": "https://housing.utexas.edu/sites/default/files/opengraph_images/ut_tower.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://housing.utexas.edu/dining/dining-locations/restaurants/cypress-bend-cafe": {
+  "image": "https://housing.utexas.edu/sites/default/files/opengraph_images/ut_tower.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://housing.utexas.edu/dining/dining-locations/restaurants/littlefield-patio-cafe": {
+  "image": "https://housing.utexas.edu/sites/default/files/opengraph_images/ut_tower.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://hteao.com/locations/cedar-park-tx": {
+  "image": "https://hteao.com/wp-content/uploads/2021/10/Cedar-Park-TX-.webp",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://hteao.com/locations/round-rock-tx-palm-valley-aw-grimes": {
+  "image": "https://hteao.com/wp-content/uploads/2025/03/Round-Rock-E.-Palm-Valley-A.W.-Grimes.webp",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://huilaushan.us": {
+  "image": "https://huilaushan.us/wp-content/uploads/2022/08/A3_Mango-Delightful-Trio-768x753.jpg",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://ilovesuperburrito.com/superburritoatthewatertank": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://intelligentsiacoffee.com": {
+  "image": "https://www.intelligentsia.com/cdn/shop/t/452/assets/logo-og.png?v=110203643234035765081797633883",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://joscoffee.com/red-river": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://kerbeylanecafe.com/locations/south": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://kickbuttcoffee.com": {
+  "image": "https://kickbuttcoffee.com/assets/img/kick-butt-coffee-logo-2026.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://lalalandcraftdrinks.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://lamadeleine.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://locations.dunkindonuts.com/en/tx/austin/12200-research-blvd/308829": {
+  "image": "https://www.dunkindonuts.com/brands/dun/android-chrome-512x512.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://locations.dunkindonuts.com/en/tx/austin/166-hargraves-dr/355896": {
+  "image": "https://www.dunkindonuts.com/brands/dun/android-chrome-512x512.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://locations.dunkindonuts.com/en/tx/cedar-park/1105-n-bell-blvd/355411": {
+  "image": "https://www.dunkindonuts.com/brands/dun/android-chrome-512x512.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://locations.dunkindonuts.com/en/tx/cedar-park/1851-s-lakeline-blvd/349738": {
+  "image": "https://www.dunkindonuts.com/brands/dun/android-chrome-512x512.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://locations.dunkindonuts.com/en/tx/round-rock/1500-s-aw-grimes-blvd/346762": {
+  "image": "https://www.dunkindonuts.com/brands/dun/android-chrome-512x512.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://locations.dutchbros.com/dutch-bros-coffee-58cdb2795785": {
+  "error": "HTTP 530",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://locations.summermooncoffee.com/locations/8300-n-fm-austin": {
+  "error": "HTTP 404",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://locations.summermooncoffee.com/locations/little-elm-trail-cedar-park": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://locations.summermooncoffee.com/locations/n-interstate-hwy-austin": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://locations.summermooncoffee.com/locations/west-anderson-austin": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://lovelampmatcha.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://luckylabcoffee.com": {
+  "image": "https://cdn.prod.website-files.com/69bf188bd25c061eb5aa16c3/6a08d9388050d8fcfe4a79ff_opengraph.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://luckylabcoffee.com/about": {
+  "image": "https://cdn.prod.website-files.com/69bf188bd25c061eb5aa16c3/6a08d9388050d8fcfe4a79ff_opengraph.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://malonecoffee.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://mediciroasting.com": {
+  "image": "https://mediciroasting.com/cdn/shop/files/logo-black_4x_de7bd69b-423a-4628-8c29-321d20ed1c28.png?v=1688151112",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://mediciroasting.com/pages/domain-cafe": {
+  "image": "https://mediciroasting.com/cdn/shop/files/logo-black_4x_de7bd69b-423a-4628-8c29-321d20ed1c28.png?v=1688151112",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://mediciroasting.com/pages/guadalupe": {
+  "image": "https://mediciroasting.com/cdn/shop/files/logo-black_4x_de7bd69b-423a-4628-8c29-321d20ed1c28.png?v=1688151112",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://mediciroasting.com/pages/south-lamar": {
+  "image": "https://mediciroasting.com/cdn/shop/files/logo-black_4x_de7bd69b-423a-4628-8c29-321d20ed1c28.png?v=1688151112",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://mediciroasting.com/pages/springdale-general": {
+  "image": "https://mediciroasting.com/cdn/shop/files/logo-black_4x_de7bd69b-423a-4628-8c29-321d20ed1c28.png?v=1688151112",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://mediciroasting.com/pages/west-lynn": {
+  "image": "https://mediciroasting.com/cdn/shop/files/logo-black_4x_de7bd69b-423a-4628-8c29-321d20ed1c28.png?v=1688151112",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://meetattexas.com/hotel/restaurants": {
+  "image": "https://meetattexas.atl1.cdn.digitaloceanspaces.com/transforms/food/_1200x630_crop_center-center_none_ns/carillon-3301.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://mercadosinnombre.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://meritcoffee.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://meritcoffee.com/pages/seaholm": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://mojodrivethru.com/lakeline": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://monkeynestcoffee.com": {
+  "image": "https://static.spotapps.co/website_images/ab_websites/82397_website_v1/social_share.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://mozartscoffee.net": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://mudhousecafe.com": {
+  "image": "https://mudhousecafe.com/images/mudhouse-trailer-hero.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://mynameisjoe.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://opasola.com": {
+  "image": "https://static1.squarespace.com/static/6669ca95e40041199f7d64aa/t/6670568a32937d65c8151d9f/1718638218437/Untitled+%283%29.jpg?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://palominocoffee.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://patikacoffee.com": {
+  "image": "https://patikacoffee.com/assets/p2-open-graph-c6e3624a0b20f30b379aebbebe22ce1fb07125fbd40fe1a5fbf768acb5974cb6.webp",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://picnikaustin.com": {
+  "image": "https://static1.squarespace.com/static/5e8e7f7708a8627bb4dae7b7/t/5eb58d4578683d6a18244ec2/1588956487809/Untitled+design+%2869%29.png?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://praxiscoffee.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://proudmarycoffee.com/pages/proud-mary-cafe-austin": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://purrfectocatlounge.com": {
+  "image": "https://static1.squarespace.com/static/61f9b1288f953d71d2fa5f8c/t/622b802326580f4fbe04b9b9/1647018019075/Purrfecto+-+Logo+v2.png?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://quacksbakery.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://radiocoffeeandbeer.com": {
+  "image": "https://cdn.prod.website-files.com/6867e2afd369ddfb187f6663/689b56ea3f598d9bdcf9727d_og-rs-logo-01.jpg",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://radiocoffeeandbeer.com/rosewood": {
+  "image": "https://cdn.prod.website-files.com/6867e2afd369ddfb187f6663/689b56ea3f598d9bdcf9727d_og-rs-logo-01.jpg",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://radiocoffeeaustin.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://rocketcoffeeatx.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://sa-ten.com": {
+  "image": "https://images.getbento.com/accounts/a9b4c8788ed013cfa574dda050e4212b/media/images/51782logo.png?w=1200&fit=fill&auto=compress,format&cs=origin&h=600&bg=EDEDF1&pad=100",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://saltydonut.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://shakesmart.com/store_locations/university-of-texas": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://sightseercoffee.co": {
+  "image": "https://sightseercoffee.co/cdn/shop/files/SSCR_banner_logo_astrocat_2a926875-6180-4275-a0eb-c62c344c92b2.png?v=1752607382",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://spokesmancoffee.com": {
+  "image": "https://static1.squarespace.com/static/563fed56e4b04f0e6efdf6f9/t/685eda9d22419c70c654e11f/1751046813056/PONO-MUG-ARTWORK-BLACKSKY.png?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://squarerut.com": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://starbucks.com": {
+  "image": "https://www.starbucks.com/assets/icons/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://strangelove.wine": {
+  "image": "https://static.spotapps.co/website_images/ab_websites/614493_website_v1/social_share.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://summermooncoffee.com": {
+  "image": "https://summermooncoffee.com/cdn/shop/files/fire_c6dd69c6-8140-4512-86f6-eed4256585c9.jpg?v=1627933874",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://swedishhill.com": {
+  "image": "https://mfwineriesdistilleries.com/wp-content/uploads/2025/05/Swedish-Hill_1.jpg",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://swedishhillaustin.com/westlake": {
+  "image": "https://cdn.prod.website-files.com/671818abe5b18daa110f3c5c/673b79eb1f6944e31882a365_swedish_og--westlake.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://teapiocalounge.com": {
+  "image": "https://teapiocalounge.com/wp-content/uploads/2026/12/Winter-Drinks-Home-Page-Image.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://terrazzotea.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://texascoffeetraders.com": {
+  "image": "https://static1.squarespace.com/static/58c963ecb3db2b0c3a8a4f35/t/5cbf4383104c7bdb8551a946/1556038533572/CT+Logo.png?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://thebrewandbrew.com": {
+  "image": "https://static1.squarespace.com/static/5a282f8c90bade1894cedc14/t/634ede04a06b2058aa6b9f44/1666113028745/brew-web-logo.png?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://thepershing.com/pershing-cafe": {
+  "image": "https://thepershing.com/wp-content/uploads/2026/02/pershing-cafe-logo.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://thunderbirdcoffee.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://tryhardcoffee.com": {
+  "image": "https://jellyslot-jepetop002.live/info/asset/LVN035.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://tweedysbar.com": {
+  "image": "https://static1.squarespace.com/static/63d969a6ae771862aa2847e6/t/660f1bf2482d107298cfd790/1712266226785/tweedyslogo-white.png?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://westchinatea.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://westpecancoffee.com": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://wildgiftcoffee.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.1hotels.com/austin/taste/neighbors": {
+  "image": "https://cdn.bfldr.com/TU9NUD0C/at//w7465pnc287mfc9fbcsrvwhb/07_1AUS_Neighbors_0520_HIGH.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.85cbakerycafe.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.angeldonuts.com": {
+  "image": "https://static1.squarespace.com/static/573203a7ab48dea767e5df5b/t/573206b6ab48dea767e5fef7/1462896312168/angeltransparent.png?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.anisdayandnight.com": {
+  "image": "https://static.spotapps.co/website_images/ab_websites/100164_website_v1/social_share.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.austinteaxchange.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.barleybean.com": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.barrettscoffee.com": {
+  "image": "https://www.barrettscoffee.com/cdn/shop/files/download-1.png?v=1612462606",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.batchatx.com": {
+  "image": "https://static1.squarespace.com/static/570fca4386db430d5b4bb451/t/57d83695b8a79b6151e241af/1473787542346/batchlogo.jpg?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.betterhalfbar.com": {
+  "image": "https://static1.squarespace.com/static/594bffe5197aeafbe96113c2/t/594c04bb29687f4662c10319/1498154268299/BH_logo1C.png?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.cafecrepeofaustin.com": {
+  "image": "https://static1.squarespace.com/static/61a50e5399edcf7173b60cab/t/61aba93dfb664d055344b090/1638639933314/Cafe-logo.jpg?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.cannoncoffeetx.com": {
+  "image": "https://static1.squarespace.com/static/5d51f15f023b0a00017205f3/t/5d59ad34a551c700019121a8/1566158133883/IMG_4207.jpg?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.capitalone.com/local/austin-domain": {
+  "image": "https://ecm.capitalone.com/WCM/bank/local/cafes/hero-banners/austin-domain/austin-domain-opengraph.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.capitalone.com/local/austin-downtownaustin": {
+  "image": "https://ecm.capitalone.com/WCM/bank/local/cafes/hero-banners/austin-downtownaustin/downtown-austin-opengraph.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.carolinerestaurant.com/the-coffeehouse-at-caroline": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.civilgoat.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.consciouscravingsaustin.com": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.countercafe.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.cuppaaustin.com": {
+  "image": "https://irp.cdn-website.com/f9eebef5/dms3rep/multi/opt/cuppa-austin-og-1920w.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.cuveecoffee.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.deardiary.coffee": {
+  "image": "https://static1.squarespace.com/static/62422683bdce1d5c0597dce0/t/62424e6dd4971e79a17652d0/1648512621337/Logo+Horizontal.png?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.dhabacafeatx.com/coffeeshop": {
+  "image": "https://static1.squarespace.com/static/636aaefbbf98fc4a8e499ea7/t/654a5a8ddc006173674eabe1/1699371661244/No+Background+Logo.png?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.drinkbambu.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.dutchbros.com": {
+  "image": "https://files.dutchbros.com/logos/primary_logo_windmill_blue_meta.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.dutchbros.com/locations/tx/austin/1815-e-parmer-ln": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.dutchbros.com/locations/tx/austin/1910-w-ben-white-blvd": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.dutchbros.com/locations/tx/austin/6216-ed-bluestein-blvd-sb": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.dutchbros.com/locations/tx/austin/9301-s-ih-35-frontage-road-nb-bldg-1": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.dutchbros.com/locations/tx/austin/9605-menchaca-rd.": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.dutchbros.com/locations/tx/cedar-park/1224-e-new-hope-dr": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.elchilito.com": {
+  "image": "https://static1.squarespace.com/static/62ace8d04159f66a8736200d/t/62f2a1b1ab15107f7380b4be/1726587865232/Sign+and+taco.jpg?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.eltigrecoffee.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.embracethegrindbtx.com/espresso-truck": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.emeraldtaverngames.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.epochcoffee.com": {
+  "image": "https://epochcoffee.com/wp-content/uploads/2022/11/Epoch_Logo_2022_simplified-01-scaled.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.etterharbinalumnicenter.com/texas-expresso": {
+  "image": "https://static1.squarespace.com/static/56b1012fa3360c487697e614/t/5f34489ff24efe75186c9ad1/1597263217790/38_rosemarys-plated-2019.jpg?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.fatcatsaustin.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.figure8coffeepurveyors.com": {
+  "image": "https://www.figure8coffeepurveyors.com/cdn/shop/files/F8_LOGO_NEW.png?height=628&pad_color=ffffff&v=1795722693&width=1200",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.gatiatx.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.godsentcoffee.com": {
+  "image": "https://static1.squarespace.com/static/67ce68702bb18b3c88cf0f46/t/6938f96cfd82da72a8d6ac48/1765341548324/black_logo_transparent_background.png?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.gongchausa.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.halcyoncoffeebar.com": {
+  "image": "https://static1.squarespace.com/static/63d8185045509e5b11cf596a/t/63fa803f45190f2afbd7aa7f/1677361215214/Web+Logo.png?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.hiveaustin.com": {
+  "image": "https://static1.squarespace.com/static/6962b3c03e2178794118be41/t/6962cf5341f3f84b0a46f3d6/1768083283908/1.png?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.houndstoothcoffee.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.idlewildcoffee.com": {
+  "image": "https://static1.squarespace.com/static/57b1331e3e00be9be5f117b5/t/663b17762abfd42b81444958/1715148662125/LOGO2.png?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.instagram.com/lionsdentea": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.joscoffee.com/south-congress-jos": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.klerjecoffee.com": {
+  "image": "https://static1.squarespace.com/static/6790187ca5e7b325a9ea4208/t/679032174135cf7a4c156f8d/1737503255193/KLERJE-webheader.png?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.kolachefactory.com": {
+  "image": "https://static1.squarespace.com/static/6a7b4952835faf3c267de25c/t/6aa20ec1876cc3274e935c79/1789005505704/kf-main-logo.png?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.kungfutea.com": {
+  "image": "https://www.kungfutea.com/wp-content/uploads/2021/08/CopyofSquircleLogo_smaller.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.laulauatx.com": {
+  "image": "https://freight.cargo.site/w/1000/i/P3234897588647756615602233182649/screenshot-2535900639.jpg",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.lavicaphe.com": {
+  "image": "https://www.lavicaphe.com/og-image.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.loboshospitality.com/mannys.asp": {
+  "image": "https://www.loboshospitality.com/images/mannys-text-logo.jpg",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.luckylabcoffee.com": {
+  "image": "https://cdn.prod.website-files.com/69bf188bd25c061eb5aa16c3/6a08d9388050d8fcfe4a79ff_opengraph.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.merfolksatx.com": {
+  "image": "https://framerusercontent.com/assets/gri7eo9Mfxf8t4TxAnmA9CLhhZQ.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.mimundocoffee.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.mirandascafe.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.mochinut.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.mogeteeusa.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.mrbobacedarpark.com": {
+  "error": "HTTP 404",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.nekoyubu.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.nomadicbeergarden.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.onceovercoffeebar.com": {
+  "image": "https://www.onceovercoffeebar.com/uploads/b/35d593c0-0528-11ec-b4af-f1c3d2797368/IMG_3268.jpeg",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.operacafeaustin.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.oscampuscafe.com": {
+  "image": "https://oscampuscafe.com/wp-content/uploads/2025/02/og-image.jpeg",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.paperboyaustin.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.peachescoffee.com": {
+  "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQd6mcc91pz59fFio9uKpsugvO0rkidrlrIPcxiTneKQHqtH_jLvfa0E6pQhHQjafY1mwOUL6VNBAtkCcDlzWwB9lFQ2ZdvUq24g5Z2OYBEda_RM-DyPprUK7rHaoWnhEbV9fCB0SYCfG_Kd1qxnR1_AKYNl0laMj5kb0R9QAo7L6H5pt2gIiBWewW26=w16383",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.pollosricos.com": {
+  "image": "https://[2600:1f18:7177:7000:7481:6b26:16d2:5abd]/wp-content/uploads/2026/07/DSC_3331-scaled.jpg",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.purelyprovisions.com": {
+  "image": "https://static1.squarespace.com/static/694db2f582504b57f8ca5716/t/69dab9066892561c57b86284/1775941894182/Purely+Logo_blue+text+CCC.png?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.revolucionsa.com": {
+  "image": "https://enjoyrev.com/wp-content/uploads/2025/06/3.jpg",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.rosensbagels.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.sa-ten.com": {
+  "image": "https://images.getbento.com/accounts/a9b4c8788ed013cfa574dda050e4212b/media/images/51782logo.png?w=1200&fit=fill&auto=compress,format&cs=origin&h=600&bg=EDEDF1&pad=100",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.sanfranciscobakeryandcafé.com": {
+  "image": "https://img1.wsimg.com/isteam/ip/13e74706-3276-40b5-8100-985fa7435058/MSH-Raspberry_Cream_Cheese_Danish-001.jpg",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.scooterscoffee.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.spokesmancoffee.com": {
+  "image": "https://static1.squarespace.com/static/563fed56e4b04f0e6efdf6f9/t/685eda9d22419c70c654e11f/1751046813056/PONO-MUG-ARTWORK-BLACKSKY.png?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.spokesmancoffee.com/pflugerville": {
+  "image": "https://static1.squarespace.com/static/563fed56e4b04f0e6efdf6f9/t/6786a6f8c0054b7e2cb539c9/1736877819978/taps.jpg?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com": {
+  "image": "https://www.starbucks.com/assets/icons/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1005537/randalls-lakeway-1779-2301-ranch-road-620-s-lakeway-tx-78734-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1006054/183-lakeline-14028-research-blvd-suite-410-austin-tx-787175995-": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1006594/3rd-lavaca-301-west-3rd-street-austin-tx-787013815-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1007391/1st-oltorf-516-w-oltorf-austin-tx-787045448-us": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1007529/hyatt-regency-austin-lobby-208-barton-springs-rd-austin-tx-78704-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1007741/berkman-51st-1801-e-51st-street-bldg-a-austin-tx-787233434-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1008672/riverside-arena-1920-east-riverside-dr-building-e-unit-100-austin-": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1008964/620-o-connor-16650-n-rr-620-road-round-rock-tx-786815300-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1015126/lakeline-mall-11200-lakeline-mall-dr-cedar-park-tx-78613-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1017572/anderson-mill-183-9617-anderson-mill-rd-238-austin-tx-78750-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1017892/crystal-falls-pkwy-lakeline-1820-crystal-falls-parkway-ste-330-leander-tx-7864": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1018074/183-a-new-hope-5111-183-a-toll-road-cedar-park-tx-786137941-us": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1018595/target-austin-south-96-2300-w-ben-white-blvd-austin-tx-78704-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1019761/parmer-dessau-1606-e-parmer-lane-suite-100-austin-tx-787537145-u": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1019779/the-domain-northside-3120-palm-way-110-austin-tx-78758-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1020414/target-austin-ut-campus-3250-2021-guadalupe-st-austin-tx-78705-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1021681/n-bell-1431-1109-n-bell-blvd-cedar-park-tx-786137087-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1022191/far-west-blvd-at-hart-ln-3637-far-west-blvd-austin-tx-787314122-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1023222/barton-springs-s-lamar-1200-barton-springs-rd-austin-tx-787041008-us": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1025113/a-w-grimes-at-gattis-school-1850-s-aw-grimes-blvd-600-round-rock-tx-786642091-": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1026919/aus-main-terminal-gate-15-3600-presidential-blvd-austin-tx-78719-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1027038/fm-1626-fm-967-230-s-fm-1626-100-buda-tx-78610-us": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1028248/burnet-braker-lane-2711-w-braker-lane-austin-tx-78758-us": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1031272": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/1038599/w-new-hope-dr-bagdad-rd-1951-bagdad-road-cedar-park-tx-78613-us": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/10405/cr-122-us-79-4450-e-palm-valley-blvd-bldg-b-ste-100-round-rock-": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/10649/sr-71-e-riverside-7709-e-ben-white-blvd-100-austin-tx-787441787-us": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/10836/us-183-crystal-falls-pkwy-1805-s-us-hwy-183-100-leander-tx-786412289-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/10839/target-pflugerville-2495-18700-limestone-commercial-dr-pflugerville-tx-7866": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/11193/lakeline-cypress-creek-1525-cypress-creek-road-suite-a-cedar-park-tx-7861": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/11419/5th-lamar-907-w-5th-st-ste-102-austin-tx-787035427-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/116570/360-bee-caves-701-south-capitol-of-texas-highway-b-200-austin-tx": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/116608/slaughter-brodie-3328-slaughter-lane-austin-tx-787486297-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/12397/s-lamar-collier-1509-south-lamar-blvd-suite-100-austin-tx-78704296": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/12495/i-35-oltorf-2300-s-ih-35-south-austin-tx-787044447-us": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/14328/hwy-1431-parmer-2800-e-whitestone-blvd-suite-140-cedar-park-tx-786": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/14916/15th-san-antonio-501-west-15th-street-austin-tx-787011516-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/15515": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/15518/william-cannon-mopac-6600-s-mopac-expressway-ste-2100-austin-tx-7874914": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/15519/westgate-william-cannon-6816-westgate-blvd-austin-tx-787454813-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/15523/bee-caves-71-12400-state-hwy-71-west-710-austin-tx-787386514-us": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/15525/metric-parmer-1700-w-parmer-lane-austin-tx-787274604-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/15528/i-35-round-rock-avenue-110-north-ih-35-round-rock-tx-786815003-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/16692/w-24th-nueces-white-house-504-w-24th-st-suite-b-austin-tx-787055231-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/16778/45th-n-lamar-4400-n-lamar-ste-104-austin-tx-787563401-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/16877/brodie-oaks-center-on-s-lamar-4006-s-lamar-blvd-austin-tx-787048802-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/17158/randalls-cedar-park-1896-1400-cypress-creek-road-cedar-park-tx-786134471-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/17909/i-35-sam-bass-1010-ih-35-round-rock-tx-786814255-us": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/18254/i-35-loop-4-15295-i-35-buda-tx-786105893-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/18566/rockwood-anderson-2900-west-anderson-lane-austin-tx-787571102-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/18579/sr-71-us-290-7015-west-us-hwy-290-austin-tx-787368303-us": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/6440/target-cedar-park-2342-1101-c-bar-ranch-trail-lot-2-cedar-park-tx-78613-u": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/6444/target-austin-southpark-2288-9500-s-i-35-feeder-rd-bldg-g-austin-tx-787481752-u": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/68132": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/6892/whitestone-183-a-toll-1335-e-whitestone-blvd-cedar-park-tx-786137598-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/7250/i-35-slaughter-9300-s-i-35-service-rd-s-bound-g-100-austin-tx-787": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/7461/mopac-parmer-2505-parmer-lane-austin-tx-787274212-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/7462/i-35-barbara-jordan-mueller-w-1201-barbara-jordan-blvd-1200-austin-tx-787233083-": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/7758/pflugerville-pkwy-fm-685-1709-pflugerville-pkwy-pflugerville-tx-786608990-u": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/7788/circle-c-on-escarpment-9600-escarpment-blvd-bldg-f-700-austin-tx-78749198": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/8285/38th-guadalupe-3706-guadalupe-street-a-austin-tx-787051486-us": {
+  "error": "HTTP 403",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/8362/great-hills-trail-jollyville-9722-great-hills-trl-ste-380-austin-tx-787597266-u": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/92592/620-lohmans-crossing-2410-ranch-road-620-south-lakeway-suite-104-lakewa": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/9417/mc-neil-dr-parmer-6301-west-parmer-lane-401-austin-tx-787296805-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/9824/target-austin-1061-5300-s-mo-pac-expy-austin-tx-787491112-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.starbucks.com/store-locator/store/9891/courtyard-austin-downtown-300-e-4th-st-austin-tx-787013612-us": {
+  "image": "https://www.starbucks.com/weblx/images/social/summary_square.png",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.stbenedictcoffee.com": {
+  "image": "https://static1.squarespace.com/static/63a4d3707740015574350bc7/t/63e0093f0d95c470c8a91f09/1675626815143/sbc-master-logo-white.png?format=1500w",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.teapiocalounge.com": {
+  "image": "https://teapiocalounge.com/wp-content/uploads/2026/12/Winter-Drinks-Home-Page-Image.png",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.texascoffeetraders.com": {
+  "image": "https://static1.squarespace.com/static/58c963ecb3db2b0c3a8a4f35/t/5cbf4383104c7bdb8551a946/1556038533572/CT+Logo.png?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.thebrewandbrew.com": {
+  "image": "https://static1.squarespace.com/static/5a282f8c90bade1894cedc14/t/634ede04a06b2058aa6b9f44/1666113028745/brew-web-logo.png?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.thelorenhotels.com/austin/cuisine/coffee-shop": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.theveganyacht.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.theyardmilkshakebar.com": {
+  "image": "https://static1.squarespace.com/static/58f81d6546c3c4272ac0fdc0/t/679cf2afd8e31e6a8e6a23b9/1738338994679/The%2BYard%2BMilkshake%2BBar%2BMilkshakes.jpeg?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.trianoncoffee.com": {
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://www.tsaocaatx.com": {
+  "error": "fetch failed",
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://www.unicorniversebakery.com": {
+  "image": "https://static1.squarespace.com/static/5ff2a38266132f51dede33f4/t/65590951254b3365e106d3a5/1700333905756/unicorniverse_logo_color.jpeg?format=1500w",
+  "frame": true,
+  "checked": "2026-12-21"
+ },
+ "https://yayacafeaustin.com": {
+  "frame": false,
+  "checked": "2026-12-21"
+ },
+ "https://zhitea.com": {
+  "image": "https://cdn.shopify.com/s/files/1/0865/3832/files/checkout_logo_2.png?height=628&pad_color=fff&v=1613515311&width=1200",
+  "frame": false,
+  "checked": "2026-12-21"
+ }
+}
