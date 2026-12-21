@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T18:07:18.873Z",
- "count": 427,
+ "updated": "2026-12-21T15:49:55.468Z",
+ "count": 428,
  "shops": [
   {
    "id": "osm-node-13787879801",
@@ -1473,7 +1473,7 @@
    "website": null,
    "menuUrl": null,
    "phone": null,
-   "openingHours": null,
+   "openingHours": "Mo-Su 07:00-22:00",
    "cuisine": "coffee_shop",
    "brand": null,
    "instagram": null,
@@ -7144,6 +7144,25 @@
    "driveThrough": false,
    "lat": 30.435046,
    "lon": -97.766783,
+   "source": "osm"
+  },
+  {
+   "id": "osm-node-14508716622",
+   "name": "Swedish Hill",
+   "category": "local-chain",
+   "address": "3663 Bee Cave Rd, West Lake Hills, TX 78746",
+   "website": "https://swedishhillaustin.com/westlake",
+   "menuUrl": null,
+   "phone": "+1 512-882-6620",
+   "openingHours": "Mo-Su 07:00-19:00",
+   "cuisine": null,
+   "brand": null,
+   "instagram": null,
+   "outdoorSeating": false,
+   "wifi": false,
+   "driveThrough": false,
+   "lat": 30.278486,
+   "lon": -97.807732,
    "source": "osm"
   },
   {
