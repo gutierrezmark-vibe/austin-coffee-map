@@ -9,6 +9,7 @@ const ENDPOINTS = [
   'https://overpass-api.de/api/interpreter',
   'https://overpass.kumi.systems/api/interpreter',
   'https://overpass.private.coffee/api/interpreter',
+  'https://maps.mail.ru/osm/tools/overpass/api/interpreter',
 ]
 const QUERY = `[out:json][timeout:120];
 (
@@ -22,8 +23,13 @@ const NATIONAL = /starbucks|dutch bros|dunkin|peet|scooter'?s|tim hortons|black 
 const LOCAL_CHAIN = /summer moon|houndstooth|medici|merit|epoch|bennu|jo'?s coffee|figure 8|cuvee|mozart|genuine joe|spokesman|radio coffee|barrett|patika|easy tiger|quack|swedish hill|irie bean|seventh flag|greater goods/i
 
 async function overpass() {
+  // The free Overpass servers are often busy: try every mirror, then wait
+  // progressively longer (up to ~6 minutes in all) before giving up.
   let lastErr
-  for (const url of [...ENDPOINTS, ...ENDPOINTS]) {
+  const waits = [0, 30, 90, 180]
+  for (const wait of waits) {
+    if (wait) { console.warn(`All mirrors busy; retrying in ${wait}s`); await new Promise((r) => setTimeout(r, wait * 1000)) }
+    for (const url of ENDPOINTS) {
     try {
       const res = await fetch(url, {
         method: 'POST',
@@ -36,7 +42,8 @@ async function overpass() {
     } catch (e) {
       lastErr = e
       console.warn('Overpass endpoint failed:', e.message)
-      await new Promise((r) => setTimeout(r, 8000))
+      await new Promise((r) => setTimeout(r, 5000))
+    }
     }
   }
   throw lastErr
@@ -67,7 +74,14 @@ function normalizeUrl(u) {
 }
 
 // Optional: node scripts/fetch-osm.mjs saved-overpass.json (offline re-run)
-const elements = process.argv[2] ? JSON.parse(await readFile(process.argv[2], 'utf8')).elements : await overpass()
+let elements
+try {
+  elements = process.argv[2] ? JSON.parse(await readFile(process.argv[2], 'utf8')).elements : await overpass()
+} catch (e) {
+  // Busy servers are not worth a failure email: keep yesterday's data and try again tomorrow.
+  console.log(`::warning::OpenStreetMap servers unavailable today, kept existing data (${e.message.slice(0, 120)})`)
+  process.exit(0)
+}
 const shops = []
 for (const e of elements) {
   const t = e.tags || {}
@@ -97,6 +111,16 @@ for (const e of elements) {
 }
 shops.sort((a, b) => a.name.localeCompare(b.name))
 
+// A busy mirror sometimes returns a truncated result. Never replace good data with a much smaller set.
+const outPath = new URL('../public/data/osm-shops.json', import.meta.url)
+try {
+  const prev = JSON.parse(await readFile(outPath, 'utf8')).count
+  if (shops.length < prev * 0.9) {
+    console.log(`::warning::Got ${shops.length} shops vs ${prev} last time; looks truncated, kept existing data`)
+    process.exit(0)
+  }
+} catch {}
+
 const logPath = new URL('../public/data/discovery-log.json', import.meta.url)
 let log = {}
 try { log = JSON.parse(await readFile(logPath, 'utf8')) } catch {}
@@ -107,6 +131,6 @@ for (const s of shops) {
   if (!log[s.id]) { log[s.id] = firstRun ? '2026-01-01' : today; if (!firstRun) added++ }
 }
 
-await writeFile(new URL('../public/data/osm-shops.json', import.meta.url), JSON.stringify({ updated: new Date().toISOString(), count: shops.length, shops }, null, 1))
+await writeFile(outPath, JSON.stringify({ updated: new Date().toISOString(), count: shops.length, shops }, null, 1))
 await writeFile(logPath, JSON.stringify(log, null, 1))
 console.log(`Wrote ${shops.length} shops (${added} newly discovered).`)
