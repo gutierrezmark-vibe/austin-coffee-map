@@ -73,6 +73,11 @@ export function Detail() {
             className={`pill-btn ${entry.visited ? 'visit-on' : ''}`}
             onClick={() => updateEntry(shop.id, { visited: !entry.visited, visitedOn: !entry.visited ? new Date().toISOString().slice(0, 10) : entry.visitedOn })}
           >{entry.visited ? '✓ Visited' : '○ Mark visited'}</button>
+          <button
+            className={`pill-btn ${entry.together ? 'together-on' : ''}`}
+            title="Visited together with Ingrid"
+            onClick={() => updateEntry(shop.id, entry.together ? { together: false } : { together: true, visited: true })}
+          >{entry.together ? '👫 With Ingrid' : '👫 Ingrid?'}</button>
         </div>
       </div>
 
@@ -256,6 +261,11 @@ export function Detail() {
               <label><input type="checkbox" checked={!!entry.visited} onChange={(e) => updateEntry(shop.id, { visited: e.target.checked, visitedOn: e.target.checked ? entry.visitedOn ?? new Date().toISOString().slice(0, 10) : entry.visitedOn })} /> Visited</label>
               <input type="date" value={entry.visitedOn ?? ''} onChange={(e) => updateEntry(shop.id, { visitedOn: e.target.value, visited: true })} />
             </section>
+            <section className="visit-row">
+              <label><input type="checkbox" checked={!!entry.together} onChange={(e) => updateEntry(shop.id, e.target.checked ? { together: true, visited: true } : { together: false })} /> 👫 Visited with Ingrid</label>
+              <label><input type="checkbox" checked={!!entry.filmed} onChange={(e) => updateEntry(shop.id, { filmed: e.target.checked })} /> 🎬 Drink &amp; film</label>
+            </section>
+            {shop.sheet && <p className="fine">Checkboxes start from your bucket-list spreadsheet; changes here are saved in this browser.</p>}
             {entry.updatedAt && <p className="fine">Saved on this device · {new Date(entry.updatedAt).toLocaleString()}</p>}
             {shop.source === 'mine' && <button className="btn danger" onClick={() => { app.removeMyShop(shop.id); select(null) }}>Remove this spot</button>}
           </>

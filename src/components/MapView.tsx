@@ -33,6 +33,7 @@ function toGeoJSON(rows: Row[]): FeatureCollection {
         category: r.shop.category,
         fav: !!r.entry.favorite,
         visited: !!r.entry.visited,
+        together: !!r.entry.together,
         bucket: !!r.shop.bucketList,
         open: r.status.state === 'open' || r.status.state === 'closing',
         isNew: r.isNew,
@@ -126,8 +127,8 @@ export function MapView({ rows }: { rows: Row[] }) {
         paint: {
           'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, ['case', ['get', 'bucket'], 4.5, 3], 13, ['case', ['get', 'bucket'], 8, 6], 16, 12],
           'circle-color': colorExpr,
-          'circle-stroke-color': ['case', ['get', 'fav'], '#ff3d8b', ['get', 'visited'], '#10b981', '#ffffff'],
-          'circle-stroke-width': ['case', ['get', 'fav'], 3, ['get', 'visited'], 2.5, 1.5],
+          'circle-stroke-color': ['case', ['get', 'fav'], '#ff3d8b', ['get', 'together'], '#a855f7', ['get', 'visited'], '#10b981', '#ffffff'],
+          'circle-stroke-width': ['case', ['get', 'fav'], 3, ['get', 'together'], 3, ['get', 'visited'], 2.5, 1.5],
           'circle-opacity': ['case', ['get', 'open'], 1, 0.62],
         },
       })
@@ -323,6 +324,7 @@ function Legend() {
           ))}
           <li><span className="dot ring pink" />Favorite</li>
           <li><span className="dot ring green" />Visited</li>
+          <li><span className="dot ring purple" />With Ingrid</li>
           <li><span className="dot faded" />Closed now</li>
         </ul>
       )}

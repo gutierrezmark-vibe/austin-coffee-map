@@ -23,7 +23,10 @@
   "lon": -97.747404,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": true
+  "hours24": true,
+  "sheet": {
+   "visited": true
+  }
  },
  {
   "id": "bl-3-bennu-coffee-highland-24hr",
@@ -36,7 +39,11 @@
   "lon": -97.714774,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": true
+  "hours24": true,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-4-better-half-coffee-cocktails",
@@ -49,7 +56,10 @@
   "lon": -97.758491,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true
+  }
  },
  {
   "id": "bl-5-black-cat-coffee-trailer",
@@ -101,7 +111,10 @@
   "lon": -97.727927,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true
+  }
  },
  {
   "id": "bl-9-cielito-lindo-cafe-inside-tomo-mags",
@@ -153,7 +166,11 @@
   "lon": -97.761786,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-13-cosmic-saltillo",
@@ -166,7 +183,11 @@
   "lon": -97.730245,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-14-cuvee-coffee-bar",
@@ -192,7 +213,11 @@
   "lon": -97.71889,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-16-epoch-coffee-n-loop-blvd-24hr",
@@ -205,7 +230,11 @@
   "lon": -97.724561,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": true
+  "hours24": true,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-17-epoch-coffee-village",
@@ -218,7 +247,11 @@
   "lon": -97.734243,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-18-epoch-coffee-far-west",
@@ -231,7 +264,10 @@
   "lon": -97.761095,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true
+  }
  },
  {
   "id": "bl-19-figure-8-coffee-chicon",
@@ -244,7 +280,11 @@
   "lon": -97.719994,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-20-figure-8-coffee-airport-blvd",
@@ -309,7 +349,10 @@
   "lon": -97.733837,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true
+  }
  },
  {
   "id": "bl-25-haraz-coffee-house",
@@ -335,7 +378,11 @@
   "lon": -97.749676,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-27-lone-man-coffee",
@@ -361,7 +408,10 @@
   "lon": -97.74223,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true
+  }
  },
  {
   "id": "bl-29-luanne-s-coffee",
@@ -387,7 +437,11 @@
   "lon": -97.711515,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-31-mozart-s-coffee-roasters",
@@ -400,7 +454,11 @@
   "lon": -97.783807,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-32-mr-brew-coffee",
@@ -413,7 +471,10 @@
   "lon": -97.7177,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true
+  }
  },
  {
   "id": "bl-33-nomadic-outpost-coffee-bar-beer-gdn",
@@ -439,7 +500,11 @@
   "lon": -97.688636,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-35-patika-south-lamar",
@@ -491,7 +556,11 @@
   "lon": -97.787376,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-39-radio-rosewood",
@@ -582,7 +651,11 @@
   "lon": -97.73544,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-46-texas-coffee-traders-cafe",
@@ -621,7 +694,11 @@
   "lon": -97.719181,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-49-try-hard-coffee-roasters",
@@ -634,7 +711,11 @@
   "lon": -97.72883,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-50-2nd-roast-at-w-hotel",
@@ -660,7 +741,11 @@
   "lon": -97.7175,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-52-barrett-s-too-n-loop",
@@ -673,7 +758,11 @@
   "lon": -97.722075,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-53-houndstooth-coffee-congress",
@@ -712,7 +801,11 @@
   "lon": -97.723183,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-56-houndstooth-coffee-n-lamar",
@@ -725,7 +818,11 @@
   "lon": -97.740062,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-57-houndstooth-coffee-bluestein",
@@ -751,7 +848,11 @@
   "lon": -97.741839,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-59-medici-roasting-springdale-rd",
@@ -829,7 +930,10 @@
   "lon": -97.735839,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true
+  }
  },
  {
   "id": "bl-65-merit-coffee-west-ave-seaholm",
@@ -881,7 +985,11 @@
   "lon": -97.720579,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-69-summer-moon-coffee-n-ih-35",
@@ -959,7 +1067,11 @@
   "lon": -97.777395,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-75-summer-moon-coffee-fm-620",
@@ -985,7 +1097,11 @@
   "lon": -97.713142,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-77-cupprimo-cupcakes-coffee",
@@ -998,7 +1114,11 @@
   "lon": -97.771356,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-78-easy-tiger-bakery-the-linc",
@@ -1011,7 +1131,11 @@
   "lon": -97.707305,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-79-easy-tiger-bakery-s-lamar",
@@ -1037,7 +1161,11 @@
   "lon": -97.704662,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-81-quack-s-43rd-st-bakery",
@@ -1050,7 +1178,11 @@
   "lon": -97.726914,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-82-captain-quack-s-bakery-menchaca",
@@ -1076,7 +1208,11 @@
   "lon": -97.755805,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-84-swedish-hill-westlake",
@@ -1102,7 +1238,11 @@
   "lon": -97.753869,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-86-first-light-cafe-first-light-books",
@@ -1115,7 +1255,11 @@
   "lon": -97.729862,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-87-cielito-lindo-cafe-tomo-mags",
@@ -1206,7 +1350,11 @@
   "lon": -97.76556,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-94-hecho-amano-truck",
@@ -1388,7 +1536,11 @@
   "lon": -97.749595,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  },
  {
   "id": "bl-108-starbucks-heb-bee-cave-rd",
@@ -1414,7 +1566,10 @@
   "lon": -97.737593,
   "bucketList": true,
   "source": "bucket-list",
-  "hours24": false
+  "hours24": false,
+  "sheet": {
+   "visited": true
+  }
  },
  {
   "id": "bl-110-starbucks-s-ih-35-s-austin",
@@ -1519,5 +1674,101 @@
   "bucketList": true,
   "source": "bucket-list",
   "hours24": false
+ },
+ {
+  "id": "bl-118-halcyon",
+  "name": "Halcyon",
+  "category": "local",
+  "address": "218 Lavaca Street, Austin, TX 78701",
+  "website": "https://www.halcyoncoffeebar.com/",
+  "lat": 30.266981,
+  "lon": -97.745661,
+  "openingHours": "Mo-We 07:30-00:00; Th-Fr 07:30-02:00; Sa 08:00-02:00; Su 08:00-00:00",
+  "listRating": null,
+  "bucketList": true,
+  "source": "bucket-list",
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
+ },
+ {
+  "id": "bl-119-teal-house",
+  "name": "Teal House",
+  "category": "local",
+  "address": "2304 South Congress Avenue, Austin, TX 78704",
+  "lat": 30.239908,
+  "lon": -97.753159,
+  "listRating": null,
+  "bucketList": true,
+  "source": "bucket-list",
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
+ },
+ {
+  "id": "bl-120-tweedy-s",
+  "name": "Tweedy's",
+  "category": "local",
+  "address": "2908 Fruth St B Unit 101, Austin, TX 78705",
+  "website": "http://tweedysbar.com/",
+  "lat": 30.295495,
+  "lon": -97.741742,
+  "listRating": null,
+  "bucketList": true,
+  "source": "bucket-list",
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
+ },
+ {
+  "id": "bl-121-bakery-lorraine-domain-northside",
+  "name": "Bakery Lorraine – Domain Northside",
+  "category": "bakery",
+  "address": "11600 Rock Rose Ave #100, Austin, TX 78758",
+  "website": "https://bakerylorraine.com/",
+  "lat": 30.401764,
+  "lon": -97.722714,
+  "listRating": null,
+  "bucketList": true,
+  "source": "bucket-list",
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
+ },
+ {
+  "id": "bl-122-dog-day-coffee",
+  "name": "Dog Day Coffee",
+  "category": "local",
+  "address": "6701 Burnet Rd Apt 101, Austin, TX 78757",
+  "website": "http://dogdaynitro.com/",
+  "lat": 30.342414,
+  "lon": -97.738378,
+  "listRating": null,
+  "bucketList": true,
+  "source": "bucket-list",
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
+ },
+ {
+  "id": "bl-123-manny-s",
+  "name": "Manny's",
+  "category": "local",
+  "address": "301 W 5th St Ste A, Austin, TX 78701",
+  "website": "https://www.loboshospitality.com/Mannys.asp",
+  "lat": 30.267588,
+  "lon": -97.745957,
+  "listRating": null,
+  "bucketList": true,
+  "source": "bucket-list",
+  "sheet": {
+   "visited": true,
+   "together": true
+  }
  }
 ]

@@ -24,12 +24,15 @@ export interface Shop {
   googlePlaceId?: string
   firstSeen?: string // ISO date this place first appeared in the data
   alsoIn?: string[] // ids of duplicates merged into this one
+  sheet?: { visited?: boolean; together?: boolean; filmed?: boolean } // checkboxes from the bucket-list spreadsheet
 }
 
 export interface UserEntry {
   favorite?: boolean
   visited?: boolean
   visitedOn?: string
+  together?: boolean // visited with Ingrid
+  filmed?: boolean // drink & film done
   myRating?: number // 1-5
   review?: string
   notes?: string

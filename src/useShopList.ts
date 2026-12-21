@@ -26,7 +26,8 @@ export function useRows() {
       const d = drive[shop.id]
       return {
         shop,
-        entry: entries[shop.id] ?? {},
+        // Spreadsheet checkboxes are the starting point; anything changed in the app wins.
+        entry: { ...shop.sheet, ...entries[shop.id] },
         live: lv,
         drive: d && Number.isFinite(d.seconds) ? d : undefined,
         crowMeters: h ? haversineMeters(h.lat, h.lon, shop.lat, shop.lon) : undefined,
@@ -68,6 +69,7 @@ export function useFilteredRows() {
       if (filters.bucketOnly && !r.shop.bucketList) return false
       if (filters.notVisited && r.entry.visited) return false
       if (filters.visited && !r.entry.visited) return false
+      if (filters.together && !r.entry.together) return false
       if (filters.newOnly && !r.isNew) return false
       return true
     })

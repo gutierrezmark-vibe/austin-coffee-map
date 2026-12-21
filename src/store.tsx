@@ -13,6 +13,7 @@ export interface Filters {
   bucketOnly: boolean
   notVisited: boolean
   visited: boolean
+  together: boolean
   newOnly: boolean
 }
 
@@ -35,7 +36,7 @@ function useAppStateImpl() {
   const [query, setQuery] = useState('')
   const [sort, setSort] = useState<SortKey>('distance')
   const [filters, setFilters] = useState<Filters>({
-    categories: new Set(ALL_CATEGORIES), openNow: false, favorites: false, bucketOnly: false, notVisited: false, visited: false, newOnly: false,
+    categories: new Set(ALL_CATEGORIES), openNow: false, favorites: false, bucketOnly: false, notVisited: false, visited: false, together: false, newOnly: false,
   })
   const [toasts, setToasts] = useState<Toast[]>([])
   const [driveProgress, setDriveProgress] = useState<string | null>(null)

@@ -58,6 +58,8 @@ function Header({ onSettings, onDiscover }: { onSettings: () => void; onDiscover
   const all = useRows()
   const bucket = all.filter((r) => r.shop.bucketList)
   const visited = bucket.filter((r) => r.entry.visited).length
+  const together = all.filter((r) => r.entry.together).length
+  const visitedAll = all.filter((r) => r.entry.visited).length
   const newCount = all.filter((r) => r.isNew).length
   const input = useRef<HTMLInputElement>(null)
   useEffect(() => {
@@ -88,9 +90,10 @@ function Header({ onSettings, onDiscover }: { onSettings: () => void; onDiscover
         ))}
       </div>
       <div className="header-actions">
-        <div className="progress-ring" title={`${visited} of ${bucket.length} bucket-list shops visited`} style={{ ['--p' as string]: pct }}>
+        <div className="progress-ring" title={`${visited} of ${bucket.length} bucket-list shops visited (${visitedAll} spots in all)`} style={{ ['--p' as string]: pct }}>
           <span>{visited}<small>/{bucket.length}</small></span>
         </div>
+        <div className="ingrid-count" title={`${together} spots visited with Ingrid`}>👫<b>{together}</b></div>
         <button className="icon-pill" onClick={onDiscover} title="Discover new spots">✨{newCount ? <i className="count">{newCount}</i> : null}</button>
         <button className={`icon-pill ${!settings.home ? 'attention' : ''}`} onClick={onSettings} title="Settings">⚙️</button>
       </div>
@@ -113,7 +116,7 @@ function FilterBar({ count }: { count: number }) {
       return { ...f, categories: next }
     })
   }
-  const flag = (k: 'openNow' | 'favorites' | 'bucketOnly' | 'notVisited' | 'visited' | 'newOnly', label: string) => (
+  const flag = (k: 'openNow' | 'favorites' | 'bucketOnly' | 'notVisited' | 'visited' | 'together' | 'newOnly', label: string) => (
     <button className={`flag ${filters[k] ? 'on' : ''}`} onClick={() => setFilters((f) => ({ ...f, [k]: !f[k], ...(k === 'visited' ? { notVisited: false } : k === 'notVisited' ? { visited: false } : {}) }))}>{label}</button>
   )
   return (
@@ -134,6 +137,7 @@ function FilterBar({ count }: { count: number }) {
         {flag('bucketOnly', '🪣 Bucket list')}
         {flag('notVisited', '○ Not visited')}
         {flag('visited', '✓ Visited')}
+        {flag('together', '👫 With Ingrid')}
         {flag('newOnly', '✨ New')}
       </div>
       <div className="sort">

@@ -62,6 +62,8 @@ const Card = memo(function Card({ row, selected, index }: { row: Row; selected: 
           )}
           {entry.myRating ? <span className="mine">You: {'★'.repeat(entry.myRating)}</span> : null}
           {entry.visited && <span className="visited-tag">✓ Visited</span>}
+          {entry.together && <span className="together-tag">👫 w/ Ingrid</span>}
+          {entry.filmed && <span className="filmed-tag">🎬 Filmed</span>}
         </div>
         <DriveLine drive={row.drive} crow={row.crowMeters} units={settings.units} />
         {entry.notes && <p className="card-notes">📝 {entry.notes}</p>}
