@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:03:02.565Z",
+ "updated": "2026-12-23T17:57:09.577Z",
  "count": 428,
  "shops": [
   {
@@ -3541,15 +3541,15 @@
    "name": "Mattina",
    "category": "local",
    "address": "111 Sandra Muraida Way #101, Austin, TX 78703",
-   "website": null,
-   "menuUrl": null,
+   "website": "https://mattinaatx.com/",
+   "menuUrl": "https://mattinaatx.com/menu",
    "phone": "+1-512-684-1001",
    "openingHours": "Mo-Su 07:00-19:00",
-   "cuisine": "italian",
+   "cuisine": "italian;coffee_shop",
    "brand": null,
    "instagram": null,
    "outdoorSeating": true,
-   "wifi": false,
+   "wifi": true,
    "driveThrough": false,
    "lat": 30.267287,
    "lon": -97.75453,
