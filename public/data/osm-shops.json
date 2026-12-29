@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T21:34:33.358Z",
- "count": 428,
+ "updated": "2026-12-29T18:56:08.377Z",
+ "count": 429,
  "shops": [
   {
    "id": "osm-node-13787879801",
@@ -2299,6 +2299,25 @@
    "driveThrough": false,
    "lat": 30.395218,
    "lon": -97.749373,
+   "source": "osm"
+  },
+  {
+   "id": "osm-node-14530289729",
+   "name": "First Light",
+   "category": "local",
+   "address": null,
+   "website": null,
+   "menuUrl": null,
+   "phone": null,
+   "openingHours": "09:00-21:00",
+   "cuisine": null,
+   "brand": null,
+   "instagram": null,
+   "outdoorSeating": false,
+   "wifi": false,
+   "driveThrough": false,
+   "lat": 30.30704,
+   "lon": -97.72979,
    "source": "osm"
   },
   {
