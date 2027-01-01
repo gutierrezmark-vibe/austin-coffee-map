@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T18:52:18.343Z",
- "count": 429,
+ "updated": "2027-01-01T18:54:57.160Z",
+ "count": 430,
  "shops": [
   {
    "id": "osm-node-13787879801",
@@ -1720,7 +1720,7 @@
    "website": "https://locations.dunkindonuts.com/en/tx/round-rock/1500-s-aw-grimes-blvd/346762",
    "menuUrl": null,
    "phone": "+1 512-388-2272",
-   "openingHours": "Mo-Fr 05:00-19:00; Sa-Su 05:30-19:00",
+   "openingHours": "Mo-We,Fr 05:00-19:00; Sa-Su 05:30-19:00; Th 05:00-18:00",
    "cuisine": "donut;coffee_shop",
    "brand": "Dunkin'",
    "instagram": null,
@@ -4750,6 +4750,25 @@
    "driveThrough": false,
    "lat": 30.468079,
    "lon": -97.761715,
+   "source": "osm"
+  },
+  {
+   "id": "osm-node-14538307245",
+   "name": "Rockman",
+   "category": "local",
+   "address": null,
+   "website": null,
+   "menuUrl": null,
+   "phone": null,
+   "openingHours": null,
+   "cuisine": "pizza",
+   "brand": null,
+   "instagram": null,
+   "outdoorSeating": false,
+   "wifi": false,
+   "driveThrough": false,
+   "lat": 30.254815,
+   "lon": -97.717579,
    "source": "osm"
   },
   {
